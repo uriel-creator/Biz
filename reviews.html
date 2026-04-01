@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Don Churros Gomez - Reviews</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <h1>Don Churros Gomez</h1>
+        <p>What Our Customers Say - ¡Opiniones de nuestros clientes!</p>
+    </header>
+    <nav style="background: #fff; border-radius: 10px; padding: 10px; margin-bottom: 20px; box-shadow: 0 1px 4px rgba(0,0,0,0.1);">
+        <a href="about.html" style="margin: 0 12px; color:#006847; text-decoration:none; font-weight:700;">About</a>
+        <a href="menu.html" style="margin: 0 12px; color:#CE1126; text-decoration:none; font-weight:700;">Menu</a>
+        <a href="locations.html" style="margin: 0 12px; color:#006847; text-decoration:none; font-weight:700;">Locations</a>
+        <a href="reviews.html" style="margin: 0 12px; color:#CE1126; text-decoration:none; font-weight:700;">Reviews</a>
+    </nav>
+    <section>
+        <h2>Customer Reviews</h2>
+        <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px;margin-bottom:14px;">
+            <img src="a10.jpg" alt="Customer enjoying churros" style="width:100%;height:160px;object-fit:cover;border-radius:8px;">
+            <img src="a5.jpg" alt="Food truck action" style="width:100%;height:160px;object-fit:cover;border-radius:8px;">
+        </div>
+        <div class="review">
+            <p class="stars">★★★★★</p>
+            <p>"Amazing churros! Reminds me of the ones back in Mexico. The chocolate dip is heavenly. Highly recommend!" - Maria S.</p>
+        </div>
+        <div class="review">
+            <p class="stars">★★★★★</p>
+            <p>"Best street food in town. Don Churros Gomez brings authentic flavors. ¡Delicioso!" - Carlos R.</p>
+        </div>
+        <div class="review">
+            <p class="stars">★★★★☆</p>
+            <p>"Love the cajeta filling. A bit of home away from home. Great Latino-owned business!" - Sofia L.</p>
+        </div>
+        <div class="review">
+            <p class="stars">★★★★★</p>
+            <p>"Fresh and crispy churros. The food truck is always clean and the staff is friendly. ¡Excelente!" - Juan P.</p>
+        </div>
+    </section>
+    <section>
+        <h2>Need help finding something?</h2>
+        <div style="background:#fff;padding:16px;border-radius:10px;box-shadow:0 2px 6px rgba(0,0,0,0.1);">
+            <p>Ask our AI guide below!</p>
+            <input id="ai-query" type="text" placeholder="Type e.g. menu, location, about..." style="width:100%;padding:10px;border:1px solid #ccc;border-radius:6px;margin-bottom:10px;">
+            <button id="ai-button" style="background:#CE1126;color:white;border:none;padding:10px 16px;border-radius:6px;cursor:pointer;">Get help</button>
+            <p id="ai-response" style="margin-top:12px;font-weight:600;color:#006847;"></p>
+        </div>
+    </section>
+    <script>
+        document.getElementById('ai-button').addEventListener('click', function () {
+            var q = document.getElementById('ai-query').value.toLowerCase();
+            var r = document.getElementById('ai-response');
+            if (!q) { r.textContent = 'Por favor ingresa algo para buscar.'; return; }
+            if (q.includes('menu') || q.includes('churro')) r.textContent = 'Para ver el menú, haz clic en Menu.';
+            else if (q.includes('location') || q.includes('hours') || q.includes('open') || q.includes('close')) r.textContent = 'Para ubicaciones y horarios, hazclic en Locations.';
+            else if (q.includes('review') || q.includes('opinion') || q.includes('feedback')) r.textContent = 'Revisa Reviews para opiniones de clientes.';
+            else if (q.includes('about') || q.includes('story') || q.includes('history')) r.textContent = 'Visita About para conocer la historia del food truck.';
+            else r.textContent = 'Usa la navegación en la parte superior: About, Menu, Locations, Reviews.';
+        });
+    </script>
+    <footer>
+        <p>&copy; 2023 Don Churros Gomez. All rights reserved.</p>
+    </footer>
+</body>
+</html> src="JavaScript.js">

@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Don Churros Gomez - About</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <h1>Don Churros Gomez</h1>
+        <p>¡Bienvenidos! Welcome to our Latino-owned churro business.</p>
+    </header>
+    <nav style="background: #fff; border-radius: 10px; padding: 10px; margin-bottom: 20px; box-shadow: 0 1px 4px rgba(0,0,0,0.1);">
+        <a href="about.html" style="margin: 0 12px; color:#006847; text-decoration:none; font-weight:700;">About</a>
+        <a href="menu.html" style="margin: 0 12px; color:#CE1126; text-decoration:none; font-weight:700;">Menu</a>
+        <a href="locations.html" style="margin: 0 12px; color:#006847; text-decoration:none; font-weight:700;">Locations</a>
+        <a href="reviews.html" style="margin: 0 12px; color:#CE1126; text-decoration:none; font-weight:700;">Reviews</a>
+    </nav>
+    <section>
+        <h2>About Us</h2>
+        <p>Don Churros Gomez is a proud Latino-owned food truck specializing in authentic churros. Inspired by traditional Mexican street food, we bring the flavors of Mexico to your neighborhood. Our churros are made fresh daily with love and the finest ingredients.</p>
+        <p>As a family business, we honor our Hispanic heritage by sharing delicious treats that remind us of home. ¡Disfruta de nuestros churros!</p>
+        <figure style="margin-top:16px; border-radius:12px; overflow:hidden; box-shadow:0 2px 6px rgba(0,0,0,0.16);">
+            <img src="a3.jpg" alt="Don Churros Gomez business" style="width:100%; height:250px; object-fit:cover;">
+            <figcaption style="text-align:center; padding:8px; background:#fff; color:#333;">Don Churros Gomez business on location</figcaption>
+        </figure>
+    </section>
+    <section>
+        <h2>Gallery</h2>
+        <div id="slideshow-1" class="slideshow-container">
+            <div class="slide">
+                <img src="cart.jpg" alt="Churro cart">
+            </div>
+            <div class="slide">
+                <img src="a10.jpg" alt="Customer enjoying churros">
+            </div>
+            <div class="slide">
+                <img class="shift-up" src="a8.jpg" alt="Churro serving">
+            </div>
+            <span class="prev-btn">❮</span>
+            <span class="next-btn">❯</span>
+            <div class="slide-counter">1 / 3</div>
+        </div>
+    </section>
+    <section>
+        <h2>Need help finding something?</h2>
+        <div style="background:#fff; padding:16px; border-radius:10px; box-shadow:0 2px 6px rgba(0,0,0,0.1);">
+            <p>Ask our AI guide below!</p>
+            <input id="ai-query" type="text" placeholder="Type e.g. menu, location, reviews..." style="width:100%; padding:10px; border:1px solid #ccc; border-radius:6px; margin-bottom:10px;">
+            <button id="ai-button" style="background:#CE1126; color:white; border:none; padding:10px 16px; border-radius:6px; cursor:pointer;">Get help</button>
+            <p id="ai-response" style="margin-top:12px; font-weight:600; color:#006847;"></p>
+        </div>
+    </section>
+    <script src="JavaScript.js"></script>
+    <footer>
+        <p>&copy; 2023 Don Churros Gomez. All rights reserved.</p>
+    </footer>
+</body>
+</html>

@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Don Churros Gomez - Locations & Hours</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <h1>Don Churros Gomez</h1>
+        <p>Find Us and Our Hours - ¡Visítanos!</p>
+    </header>
+    <nav style="background: #fff; border-radius: 10px; padding: 10px; margin-bottom: 20px; box-shadow: 0 1px 4px rgba(0,0,0,0.1);">
+        <a href="about.html" style="margin: 0 12px; color:#006847; text-decoration:none; font-weight:700;">About</a>
+        <a href="menu.html" style="margin: 0 12px; color:#CE1126; text-decoration:none; font-weight:700;">Menu</a>
+        <a href="locations.html" style="margin: 0 12px; color:#006847; text-decoration:none; font-weight:700;">Locations</a>
+        <a href="reviews.html" style="margin: 0 12px; color:#CE1126; text-decoration:none; font-weight:700;">Reviews</a>
+    </nav>
+    <section>
+        <h2>Locations</h2>
+        <div class="location">
+            <h3>Downtown Plaza</h3>
+            <p>123 Main Street, Downtown City</p>
+        </div>
+        <div class="location">
+            <h3>Park Avenue</h3>
+            <p>456 Park Ave, Uptown City</p>
+        </div>
+        <div class="location">
+            <h3>Beach Boardwalk</h3>
+            <p>789 Beach Blvd, Seaside Town</p>
+        </div>
+        <div style="margin-top:20px; display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:12px;">
+            <img src="truck.jpg" alt="Food truck downtown" style="width:100%;height:160px;object-fit:cover;border-radius:8px;">
+            <img src="a8.jpg" alt="Churro serving" style="width:100%;height:160px;object-fit:cover;border-radius:8px;">
+            <img src="inside.jpg" alt="Happy customers" style="width:100%;height:160px;object-fit:cover;border-radius:8px;">
+        </div>
+    </section>
+    <section>
+        <h2>Hours</h2>
+        <p><strong>Monday - Wednesday:</strong> Closed</p>
+        <p><strong>Thursday - Sunday:</strong> 10:00 AM - 8:00 PM</p>
+        <p><strong>Closing Time:</strong> We close at 8:00 PM on open days. ¡Hasta luego!</p>
+    </section>
+    <section>
+        <h2>Need help finding something?</h2>
+        <div style="background:#fff;padding:16px;border-radius:10px;box-shadow:0 2px 6px rgba(0,0,0,0.1);">
+            <p>Ask our AI guide below!</p>
+            <input id="ai-query" type="text" placeholder="Type e.g. menu, location, reviews..." style="width:100%;padding:10px;border:1px solid #ccc;border-radius:6px;margin-bottom:10px;">
+            <button id="ai-button" style="background:#CE1126;color:white;border:none;padding:10px 16px;border-radius:6px;cursor:pointer;">Get help</button>
+            <p id="ai-response" style="margin-top:12px;font-weight:600;color:#006847;"></p>
+        </div>
+    </section>
+    <script>
+        document.getElementById('ai-button').addEventListener('click', function () {
+            var q = document.getElementById('ai-query').value.toLowerCase();
+            var r = document.getElementById('ai-response');
+            if (!q) { r.textContent = 'Por favor ingresa algo para buscar.'; return; }
+            if (q.includes('menu') || q.includes('churro')) r.textContent = 'Para ver el menú con los churros deliciosos visita Menu.';
+            else if (q.includes('location') || q.includes('hours') || q.includes('open') || q.includes('close')) r.textContent = '¡Estás en la página de ubicaciones y horarios!';
+            else if (q.includes('review') || q.includes('opinion') || q.includes('feedback')) r.textContent = 'Para reseñas, visita Reviews.';
+            else if (q.includes('about') || q.includes('story') || q.includes('history')) r.textContent = 'Para saber más sobre nosotros, visita About.';
+            else r.textContent = 'Usa la navegación para ir a About, Menu, Locations o Reviews.';
+        });
+    </script>
+    <footer>
+        <p>&copy; 2023 Don Churros Gomez. All rights reserved.</p>
+    </footer>
+</body>
+</html> src="JavaScript.js">
